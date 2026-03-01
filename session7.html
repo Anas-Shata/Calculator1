@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="session7.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <h1>Calculator</h1>
+
+        <div class="input-group">
+          <label for="num1">First Number</label>
+          <input type="number" id="num1" placeholder="Enter first number" />
+        </div>
+
+        <div class="input-group">
+          <label for="num2">Second Number</label>
+          <input type="number" id="num2" placeholder="Enter second number" />
+        </div>
+
+        <div class="button-grid">
+          <button class="operator-btn add" id="btn-add">
+            <span class="icon">+</span>
+            <span class="label">Add</span>
+          </button>
+          <button class="operator-btn subtract" id="btn-sub">
+            <span class="icon">−</span>
+            <span class="label">Subtract</span>
+          </button>
+          <button class="operator-btn multiply" id="btn-mul">
+            <span class="icon">×</span>
+            <span class="label">Multiply</span>
+          </button>
+          <button class="operator-btn divide" id="btn-div">
+            <span class="icon">÷</span>
+            <span class="label">Divide</span>
+          </button>
+        </div>
+
+        <div class="result-container">
+          <label>Result</label>
+          <div id="result" class="result">0</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
